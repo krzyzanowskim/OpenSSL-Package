@@ -20,7 +20,7 @@ let package = Package(
         .binaryTarget(
             name: "OpenSSL",
             url: "https://github.com/krzyzanowskim/OpenSSL/releases/download/4.1.1000/OpenSSL.xcframework.zip",
-            checksum: "3785463c68017510ad2d01f384f7fbbc9590c7f22d247052536efaf517cf3983"
+            checksum: "ddd170787481af63534baaef56ed26839eccbb022d1eb8580dd9d2847fc5fcec"
         )
     ]
 )
